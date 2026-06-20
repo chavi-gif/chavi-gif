@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Chavi
 
-<!--
-**chavi-gif/chavi-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ICT Undergraduate passionate about software development and modern web technologies.
 
-Here are some ideas to get you started:
+💻 I enjoy building practical applications, solving real-world problems, and continuously improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+
+- Java Development
+- Web Technologies
+- Database Management
+- Software Engineering Practices
+
+🛠 Tech Stack:
+
+- Java
+- HTML5
+- CSS3
+- JavaScript
+- MySQL
+- Git & GitHub
+
+🚀 Featured Projects:
+
+- Event Management System
+- ICTSCxMS
+- Academic and Personal Development Projects
+
+📫 Connect with me:
+
+- LinkedIn: www.linkedin.com/in/chavindya-nishadini-331a552b0
+- Email: chavinisha11@gmail.com
+
+⚡ Goal: To become a skilled Software Engineer and contribute to innovative technology solutions.

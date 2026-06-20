@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Chavi
+# 👋 Hi, I'm Chavindya Nishadini
 
 🎓 ICT Undergraduate passionate about software development and modern web technologies.
 
